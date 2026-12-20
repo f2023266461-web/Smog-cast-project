@@ -1,0 +1,15 @@
+RESULT tier=S members=16 hours=48 n=120 dt=144.000000 steps_per_hour=25 updates=276480000 total_s=1.521653 setup_s=0.004428 inputs_s=0.167529 boundary_s=0.008421 stencil_s=0.935269 reduce_s=0.095976 output_s=0.308941 ns_per_update=3.3828 checksum=21657406.182055119
+
+SmogCast serial baseline  |  tier S (120x120, dx=1000 m)  |  16 member(s), 48 h
+dt_max = 145.161 s, dt = 144.000 s, 25 steps/hour, 276480000 cell updates
+Timing breakdown (wall clock, std::chrono::steady_clock, tick = 1 ns):
+  setup              0.0044 s    0.29 %
+  hourly inputs      0.1675 s   11.01 %
+  boundary           0.0084 s    0.55 %
+  stencil            0.9353 s   61.46 %
+  reductions         0.0960 s    6.31 %
+  output I/O         0.3089 s   20.30 %
+  TOTAL              1.5217 s
+Stencil cost: 3.383 ns per cell update
+Member 0 final field: min 46.2607  max 185.5984  sum 1.4131135565e+06
+Outputs written to out_S/

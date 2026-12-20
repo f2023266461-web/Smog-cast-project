@@ -1,0 +1,19 @@
+SmogCast serial baseline - verification suite
+------------------------------------------------------------------
+[PASS] T1 work table tier S                     steps=1200 updates/member=1.728e+07
+[PASS] T1 work table tier M                     steps=5232 updates/member=1.205e+09
+[PASS] T1 work table tier L                     steps=15360 updates/member=2.212e+10
+[PASS] T1 work table tier XL                    steps=38400 updates/member=2.212e+11
+[PASS] T2 pure decay = exact solution           max rel error 1.33e-15 (exact 13.397967)
+[PASS] T3 uniform field stays uniform           max abs change 0.00e+00
+[PASS] T4 mass conserved (diffusion only)       relative drift 2.05e-15
+[PASS] T5 symmetry of centred blob              max asymmetry 3.55e-15
+[PASS] T6 upwind: blob moves east (u>0)         moved 20000.0 m, expected 20000.0 m
+[PASS] T6 upwind: blob moves west (u<0)         moved -20000.0 m, expected -20000.0 m
+[PASS] T7 in-place update differs (unsafe)      max difference after 1 step 4.541e+01 ug/m3
+[PASS] T8 full S run: no negative PM2.5         minimum final value 38.7150
+[PASS] T9 determinism: 2 runs bit-identical     checksum member0 = 1413113.5565137477
+[PASS] T10 districts cover every cell once      cells counted 14400
+[PASS] T11 top-20 heap == full sort (tie)       rank-1 value 499.900
+------------------------------------------------------------------
+15 passed, 0 failed
