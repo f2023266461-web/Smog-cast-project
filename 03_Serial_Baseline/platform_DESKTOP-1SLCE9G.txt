@@ -1,0 +1,15 @@
+Date      : Fri Dec 18 17:32:12 PKT 2026
+OS        : Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+Compiler  : g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Flags     : -O2 -std=c++17 -Wall -Wextra
+CPU(s):                                  8
+Model name:                              11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+L1d cache:                               192 KiB (4 instances)
+L2 cache:                                5 MiB (4 instances)
+L3 cache:                                12 MiB (1 instance)
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       542Mi       7.0Gi       4.1Mi       245Mi       7.1Gi
+BANDWIDTH triad_best_s=0.021617 gbs_counting_3_streams=18.63 gbs_with_write_allocate=24.84 check=7.0

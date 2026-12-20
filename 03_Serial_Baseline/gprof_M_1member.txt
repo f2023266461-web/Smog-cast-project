@@ -1,0 +1,161 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls   s/call   s/call  name    
+ 96.86      4.32     4.32     5232     0.00     0.00  smog::step_stencil(smog::Grid const&, smog::Grid&, smog::Grid const&, smog::Grid const&, smog::Grid const&, smog::Params const&)
+  1.12      4.37     0.05       48     0.00     0.00  smog::hourly_inputs(int, smog::MemberPerturbation const&, smog::StaticInputs const&, double, smog::Grid&, smog::Grid&, smog::Grid&, std::vector<double, std::allocator<double> >&)
+  0.90      4.41     0.04       48     0.00     0.00  smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&)
+  0.67      4.44     0.03     5232     0.00     0.00  smog::apply_boundary(smog::Grid&, std::vector<double, std::allocator<double> > const*)
+  0.22      4.45     0.01       57     0.00     0.00  std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&)
+  0.22      4.46     0.01       48     0.00     0.00  smog::update_peak_1km(smog::Grid const&, double, std::vector<double, std::allocator<double> >&)
+  0.00      4.46     0.00   543010     0.00     0.00  smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&)
+  0.00      4.46     0.00   182090     0.00     0.00  void std::__push_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>&)
+  0.00      4.46     0.00    90565     0.00     0.00  void std::__adjust_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>)
+  0.00      4.46     0.00    15896     0.00     0.00  smog::now_seconds()
+  0.00      4.46     0.00       48     0.00     0.00  void std::__insertion_sort<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>)
+  0.00      4.46     0.00       48     0.00     0.00  void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>)
+  0.00      4.46     0.00        6     0.00     0.00  frame_dummy
+  0.00      4.46     0.00        3     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::~_Vector_base()
+  0.00      4.46     0.00        3     0.00     0.00  void std::vector<double, std::allocator<double> >::_M_realloc_append<double const&>(double const&)
+  0.00      4.46     0.00        2     0.00     0.00  smog::Results::~Results()
+  0.00      4.46     0.00        2     0.00     0.00  std::_Vector_base<int, std::allocator<int> >::~_Vector_base()
+  0.00      4.46     0.00        2     0.00     0.00  std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&)
+  0.00      4.46     0.00        1     0.00     4.46  smog::run_forecast(smog::Config const&, smog::Timers&)
+  0.00      4.46     0.00        1     0.00     0.00  smog::tier_from_name(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+  0.00      4.46     0.00        1     0.00     0.00  smog::compute_timestep(double)
+  0.00      4.46     0.00        1     0.00     0.00  smog::build_static_inputs(int, double)
+  0.00      4.46     0.00        1     0.00     0.00  smog::member_perturbation(unsigned long, int)
+
+			Call graph
+
+
+granularity: each sample hit covers 4 byte(s) for 0.22% of 4.46 seconds
+
+index % time    self  children    called     name
+                                                 <spontaneous>
+[1]    100.0    0.00    4.46                 main [1]
+                0.00    4.46       1/1           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+                0.00    0.00       6/6           frame_dummy [10]
+                0.00    0.00       3/3           std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [22]
+                0.00    0.00       2/2           std::_Vector_base<int, std::allocator<int> >::~_Vector_base() [25]
+                0.00    0.00       2/15896       smog::now_seconds() [19]
+                0.00    0.00       2/2           smog::Results::~Results() [24]
+-----------------------------------------------
+                0.00    4.46       1/1           main [1]
+[2]    100.0    0.00    4.46       1         smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+                4.32    0.00    5232/5232        smog::step_stencil(smog::Grid const&, smog::Grid&, smog::Grid const&, smog::Grid const&, smog::Grid const&, smog::Params const&) [3]
+                0.05    0.01      48/48          smog::hourly_inputs(int, smog::MemberPerturbation const&, smog::StaticInputs const&, double, smog::Grid&, smog::Grid&, smog::Grid&, std::vector<double, std::allocator<double> >&) [4]
+                0.04    0.00      48/48          smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+                0.03    0.00    5232/5232        smog::apply_boundary(smog::Grid&, std::vector<double, std::allocator<double> > const*) [6]
+                0.01    0.00      48/48          smog::update_peak_1km(smog::Grid const&, double, std::vector<double, std::allocator<double> >&) [8]
+                0.00    0.00       5/57          std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&) [7]
+                0.00    0.00       1/1           smog::build_static_inputs(int, double) [9]
+                0.00    0.00   15894/15896       smog::now_seconds() [19]
+                0.00    0.00       3/3           void std::vector<double, std::allocator<double> >::_M_realloc_append<double const&>(double const&) [23]
+                0.00    0.00       2/2           std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) [26]
+                0.00    0.00       1/1           smog::tier_from_name(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [27]
+                0.00    0.00       1/1           smog::compute_timestep(double) [28]
+                0.00    0.00       1/1           smog::member_perturbation(unsigned long, int) [29]
+-----------------------------------------------
+                4.32    0.00    5232/5232        smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[3]     96.9    4.32    0.00    5232         smog::step_stencil(smog::Grid const&, smog::Grid&, smog::Grid const&, smog::Grid const&, smog::Grid const&, smog::Params const&) [3]
+-----------------------------------------------
+                0.05    0.01      48/48          smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[4]      1.3    0.05    0.01      48         smog::hourly_inputs(int, smog::MemberPerturbation const&, smog::StaticInputs const&, double, smog::Grid&, smog::Grid&, smog::Grid&, std::vector<double, std::allocator<double> >&) [4]
+                0.01    0.00      48/57          std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&) [7]
+-----------------------------------------------
+                0.04    0.00      48/48          smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[5]      0.9    0.04    0.00      48         smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+                0.00    0.00   91525/182090      void std::__push_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>&) [17]
+                0.00    0.00   90565/90565       void std::__adjust_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [18]
+                0.00    0.00     396/543010      smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [16]
+                0.00    0.00      48/48          void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [21]
+                0.00    0.00      48/48          void std::__insertion_sort<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [20]
+-----------------------------------------------
+                0.03    0.00    5232/5232        smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[6]      0.7    0.03    0.00    5232         smog::apply_boundary(smog::Grid&, std::vector<double, std::allocator<double> > const*) [6]
+-----------------------------------------------
+                0.00    0.00       4/57          smog::build_static_inputs(int, double) [9]
+                0.00    0.00       5/57          smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+                0.01    0.00      48/57          smog::hourly_inputs(int, smog::MemberPerturbation const&, smog::StaticInputs const&, double, smog::Grid&, smog::Grid&, smog::Grid&, std::vector<double, std::allocator<double> >&) [4]
+[7]      0.2    0.01    0.00      57         std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&) [7]
+-----------------------------------------------
+                0.01    0.00      48/48          smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[8]      0.2    0.01    0.00      48         smog::update_peak_1km(smog::Grid const&, double, std::vector<double, std::allocator<double> >&) [8]
+-----------------------------------------------
+                0.00    0.00       1/1           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[9]      0.0    0.00    0.00       1         smog::build_static_inputs(int, double) [9]
+                0.00    0.00       4/57          std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&) [7]
+-----------------------------------------------
+                                   8             frame_dummy [10]
+                0.00    0.00       6/6           main [1]
+[10]     0.0    0.00    0.00       6+8       frame_dummy [10]
+                                   8             frame_dummy [10]
+-----------------------------------------------
+                0.00    0.00     396/543010      smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+                0.00    0.00    1152/543010      void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [21]
+                0.00    0.00    2837/543010      void std::__insertion_sort<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [20]
+                0.00    0.00  233435/543010      void std::__push_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>&) [17]
+                0.00    0.00  305190/543010      void std::__adjust_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [18]
+[16]     0.0    0.00    0.00  543010         smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [16]
+-----------------------------------------------
+                0.00    0.00   90565/182090      void std::__adjust_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [18]
+                0.00    0.00   91525/182090      smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+[17]     0.0    0.00    0.00  182090         void std::__push_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>&) [17]
+                0.00    0.00  233435/543010      smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [16]
+-----------------------------------------------
+                0.00    0.00   90565/90565       smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+[18]     0.0    0.00    0.00   90565         void std::__adjust_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [18]
+                0.00    0.00  305190/543010      smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [16]
+                0.00    0.00   90565/182090      void std::__push_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>&) [17]
+-----------------------------------------------
+                0.00    0.00       2/15896       main [1]
+                0.00    0.00   15894/15896       smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[19]     0.0    0.00    0.00   15896         smog::now_seconds() [19]
+-----------------------------------------------
+                0.00    0.00      48/48          smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+[20]     0.0    0.00    0.00      48         void std::__insertion_sort<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [20]
+                0.00    0.00    2837/543010      smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [16]
+-----------------------------------------------
+                                  48             void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [21]
+                0.00    0.00      48/48          smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [5]
+[21]     0.0    0.00    0.00      48+48      void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [21]
+                0.00    0.00    1152/543010      smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [16]
+                                  48             void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>) [21]
+-----------------------------------------------
+                0.00    0.00       3/3           main [1]
+[22]     0.0    0.00    0.00       3         std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [22]
+-----------------------------------------------
+                0.00    0.00       3/3           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[23]     0.0    0.00    0.00       3         void std::vector<double, std::allocator<double> >::_M_realloc_append<double const&>(double const&) [23]
+-----------------------------------------------
+                0.00    0.00       2/2           main [1]
+[24]     0.0    0.00    0.00       2         smog::Results::~Results() [24]
+-----------------------------------------------
+                0.00    0.00       2/2           main [1]
+[25]     0.0    0.00    0.00       2         std::_Vector_base<int, std::allocator<int> >::~_Vector_base() [25]
+-----------------------------------------------
+                0.00    0.00       2/2           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[26]     0.0    0.00    0.00       2         std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&) [26]
+-----------------------------------------------
+                0.00    0.00       1/1           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[27]     0.0    0.00    0.00       1         smog::tier_from_name(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [27]
+-----------------------------------------------
+                0.00    0.00       1/1           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[28]     0.0    0.00    0.00       1         smog::compute_timestep(double) [28]
+-----------------------------------------------
+                0.00    0.00       1/1           smog::run_forecast(smog::Config const&, smog::Timers&) [2]
+[29]     0.0    0.00    0.00       1         smog::member_perturbation(unsigned long, int) [29]
+-----------------------------------------------
+
+Index by function name
+
+  [19] smog::now_seconds()     [8] smog::update_peak_1km(smog::Grid const&, double, std::vector<double, std::allocator<double> >&) [23] void std::vector<double, std::allocator<double> >::_M_realloc_append<double const&>(double const&)
+   [2] smog::run_forecast(smog::Config const&, smog::Timers&) [28] smog::compute_timestep(double) [26] std::vector<int, std::allocator<int> >::_M_fill_assign(unsigned long, int const&)
+   [3] smog::step_stencil(smog::Grid const&, smog::Grid&, smog::Grid const&, smog::Grid const&, smog::Grid const&, smog::Params const&) [9] smog::build_static_inputs(int, double) [17] void std::__push_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_val<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>&)
+   [4] smog::hourly_inputs(int, smog::MemberPerturbation const&, smog::StaticInputs const&, double, smog::Grid&, smog::Grid&, smog::Grid&, std::vector<double, std::allocator<double> >&) [29] smog::member_perturbation(unsigned long, int) [18] void std::__adjust_heap<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, long, smog::Hotspot, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>)
+   [5] smog::hourly_reduce(smog::Grid const&, smog::StaticInputs const&, std::array<smog::DistrictStats, 9ul>&, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> >&) [24] smog::Results::~Results() [20] void std::__insertion_sort<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>)
+   [6] smog::apply_boundary(smog::Grid&, std::vector<double, std::allocator<double> > const*) [22] std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [21] void std::__introsort_loop<__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)> >(__gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, __gnu_cxx::__normal_iterator<smog::Hotspot*, std::vector<smog::Hotspot, std::allocator<smog::Hotspot> > >, long, __gnu_cxx::__ops::_Iter_comp_iter<bool (*)(smog::Hotspot const&, smog::Hotspot const&)>)
+  [16] smog::hotspot_better(smog::Hotspot const&, smog::Hotspot const&) [25] std::_Vector_base<int, std::allocator<int> >::~_Vector_base() [10] frame_dummy
+  [27] smog::tier_from_name(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [7] std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&)
