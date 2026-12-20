@@ -1,0 +1,11 @@
+# build products
+03_Serial_Baseline/serial
+03_Serial_Baseline/tests
+03_Serial_Baseline/bandwidth
+03_Serial_Baseline/serial_prof
+*.exe
+*.o
+gmon.out
+# large run outputs (samples are kept in 03_Serial_Baseline/sample_output/)
+03_Serial_Baseline/out_*/
+03_Serial_Baseline/results/out_bench/
